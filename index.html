@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <style>
+        
+        :root {
+            --bg-dark: #0d1117;      
+            --bg-card: #161b22;       
+            --text-main: #c9d1d9;    
+            --accent: #58a6ff;       
+            --border: #30363d;        
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg-dark);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 4rem 1rem;
+            background: linear-gradient(colourless, var(--bg-card));
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            margin-bottom: 2rem;
+        }
+
+        h1 {
+            color: white;
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        section {
+            background: var(--bg-card);
+            padding: 2.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+
+        h2 {
+            color: var(--accent);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.5rem;
+        }
+
+        .project-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .project-item {
+            padding: 1rem 0;
+            border-bottom: 1px dashed var(--border);
+        }
+
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 2rem;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+
+        a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Festus Issa</h1>
+        <p>Developer | Designer | Explorer</p>
+    </header>
+
+    <section>
+        <h2>About</h2>
+        <p>I specialize in building clean, efficient web solutions. This site is hosted on GitHub Pages using a custom dark-mode theme.</p>
+        
+        <h2>Featured Projects</h2>
+        <div class="project-list">
+            <div class="project-item">
+                <strong>Orbital Tracker</strong>
+                <p>A real-time data visualization tool for satellite paths.</p>
+            </div>
+            <div class="project-item">
+                <strong> Deep Blue UI</strong>
+                <p>A CSS framework focused on accessibility and dark themes.</p>
+            </div>
+        </div>
+
+        <div class="links">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="mailto:hello@example.com">Email Me</a>
+        </div>
+    </section>
+
+</body>
+</html>
